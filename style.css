@@ -1,0 +1,67 @@
+:root {
+  --bg: #0f0f0f;
+  --card: #1c1c1c;
+  --accent: #d90000;
+  --text: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: #fff;
+  color: #000;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 32px;
+}
+
+.hero-main {
+  background: #111;
+  min-height: 300px;
+  position: relative;
+}
+
+.hero-card {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: var(--card);
+  padding: 16px;
+}
+
+.hero-side,
+.ranking-card,
+.event-card {
+  background: var(--card);
+  padding: 16px;
+}
+
+.section {
+  padding: 32px;
+}
+
+.rankings,
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
