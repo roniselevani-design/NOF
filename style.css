@@ -1,3 +1,7 @@
+
+
+
+
 :root {
   --bg: #0f0f0f;
   --card: #1c1c1c;
@@ -64,4 +68,14 @@ nav a {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 16px;
+}
+
+/* styling for contender images */
+.top-img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 8px;
+  border-radius: 50%;
 }
